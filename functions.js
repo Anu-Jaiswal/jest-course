@@ -1,16 +1,16 @@
-// const sum = (a,b) => {
-//     return a+b;
-// }
+const sum = (a,b) => {
+    return a+b;
+}
 
-// module.exports = sum;
+module.exports = sum;
 
-// function myfunction(input) {
-//     if(input !== "number"){
-//         throw new Error("Invalid input: not a number");
-//     }
-// }
+function myfunction(input) {
+    if(input !== "number"){
+        throw new Error("Invalid input: not a number");
+    }
+}
 
-// module.exports = myfunction;
+module.exports = myfunction;
 
 function fetchData(callback) {
     setTimeout(() =>{
