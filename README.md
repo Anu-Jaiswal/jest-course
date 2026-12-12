@@ -13,7 +13,6 @@ This repository contains my practice code and examples while learning **Jest**, 
 
 ### Tech Stack
 - JavaScript
-- Node.js
 - Jest
 
 **Purpose:** To understand JavaScript testing concepts and improve code reliability through practical implementation.
